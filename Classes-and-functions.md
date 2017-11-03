@@ -52,3 +52,9 @@ returns the first empty spot of a char array, used in enteredLetter
 
 # GameLounge
 Where all chat handling occurs.
+
+### clientInfo
+
+### checkForWord
+
+### clientJoins
