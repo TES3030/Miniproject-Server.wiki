@@ -54,7 +54,10 @@ returns the first empty spot of a char array, used in enteredLetter
 Where all chat handling occurs.
 
 ### clientInfo
+Prints the information about the game lounge to the client
 
 ### checkForWord
+Checks if the input matches any of the commands if it doesn't fit any command it prints the word in the chat 
 
 ### clientJoins
+Adds the connecting client to the list of clients, displays connecting clients as well as all clients in the lobby
