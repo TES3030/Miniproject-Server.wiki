@@ -1,6 +1,6 @@
 Here's a description of central classes
 
-## Server
+# Server
 Server runs the ServerThread and adds a new thread every time a new client connects.
 
 ### main
@@ -12,7 +12,7 @@ System.out.println("IP address: " + Inet4Address.getLocalHost().getHostAddress()
 while(true) {...}
 ```
 
-## ServerThread
+# ServerThread
 Let's the client connect with a unique nickname, and has a nested do while loop where the inner is the game, and the outer is the game lounge.
 
 ### run
@@ -50,5 +50,5 @@ Checks if the character is contained in the word, used in printWord
 ### findEmptyPosition
 returns the first empty spot of a char array, used in enteredLetter
 
-## GameLounge
+# GameLounge
 Where all chat handling occurs.
